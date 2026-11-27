@@ -1,6 +1,6 @@
 # 👨‍💻 Junior
 
-### 🚀 Fullstack & AI Engineer @ Redbrick
+### 🚀 Fullstack & AI Engineer
 
 ## 📋 Summary
 
